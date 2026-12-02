@@ -1,106 +1,169 @@
 
 const tasks = [
-    { number: 1, title: "Task 1 – Add Your Topic", description: "Add your first internship task description and learning details.", tech: "HTML, CSS, JavaScript" },
-    { number: 2, title: "Task 2 – Add Your Topic", description: "Add your second internship task description and learning details.", tech: "HTML, CSS, JavaScript" },
-    { number: 3, title: "Task 3 – Add Your Topic", description: "Add your third internship task description and learning details.", tech: "HTML, CSS, JavaScript" },
-    { number: 4, title: "Task 4 – Add Your Topic", description: "Add your fourth internship task description and learning details.", tech: "HTML, CSS, JavaScript" },
-    { number: 5, title: "Task 5 – Add Your Topic", description: "Add your fifth internship task description and learning details.", tech: "HTML, CSS, JavaScript" },
-    { number: 6, title: "Task 6 – Add Your Topic", description: "Add your sixth internship task description and learning details.", tech: "HTML, CSS, JavaScript" },
-    { number: 7, title: "Task 7 – Add Your Topic", description: "Add your seventh internship task description and learning details.", tech: "HTML, CSS, JavaScript" },
-    { number: 8, title: "Task 8 – Add Your Topic", description: "Add your eighth internship task description and learning details.", tech: "HTML, CSS, JavaScript" },
-    { number: 9, title: "Task 9 – Add Your Topic", description: "Add your ninth internship task description and learning details.", tech: "HTML, CSS, JavaScript" },
-    { number: 10, title: "Task 10 – Add Your Topic", description: "Add your tenth internship task description and learning details.", tech: "HTML, CSS, JavaScript" },
-    { number: 11, title: "Task 11 – Add Your Topic", description: "Add your eleventh internship task description and learning details.", tech: "HTML, CSS, JavaScript" },
-    { number: 12, title: "Task 12 – Add Your Topic", description: "Add your twelfth internship task description and learning details.", tech: "HTML, CSS, JavaScript" },
-    { number: 13, title: "Task 13 – Add Your Topic", description: "Add your thirteenth internship task description and learning details.", tech: "HTML, CSS, JavaScript" },
-    { number: 14, title: "Task 14 – Add Your Topic", description: "Add your fourteenth internship task description and learning details.", tech: "HTML, CSS, JavaScript" },
-    { number: 15, title: "Task 15 – Add Your Topic", description: "Add your fifteenth internship task description and learning details.", tech: "HTML, CSS, JavaScript" },
-    { number: 16, title: "Task 16 – Add Your Topic", description: "Add your sixteenth internship task description and learning details.", tech: "HTML, CSS, JavaScript" },
-    { number: 17, title: "Personal Portfolio Website", description: "Create a personal portfolio to display your introduction, skills, projects and contact details.", tech: "HTML, CSS, JavaScript", link: "https://shahhinal1510.github.io/hinal-portfolio/" },
-    { number: 18, title: "Mobile Responsive Navbar", description: "Create a responsive navigation bar with a hamburger menu for mobile screens.", tech: "HTML, CSS, JavaScript", link: "https://shahhinal1510.github.io/hinal-portfolio/" },
-    { number: 19, title: "Landing Page", description: "Create an attractive landing page for HiTea Café with a hero section, about section and menu.", tech: "HTML, CSS" },
-    { number: 20, title: "JavaScript Calculator", description: "Build a calculator that performs mathematical operations with an interactive interface.", tech: "HTML, CSS, JavaScript" },
-    { number: 21, title: "To-Do List Web App", description: "Create a task manager to add, edit, complete and delete tasks using Local Storage.", tech: "HTML, CSS, JavaScript" },
-    { number: 22, title: "Weather App Using API", description: "Display temperature, weather conditions, humidity and wind speed using OpenWeatherMap API.", tech: "HTML, CSS, JavaScript, API", link: "https://openweathermap.org/api" },
-    { number: 23, title: "Responsive Login & Signup Page", description: "Create separate responsive login and signup pages with form validation and Local Storage.", tech: "HTML, CSS, JavaScript", link: "https://www.w3schools.com/howto/howto_css_login_form.asp" }
+    {
+        title: "Introduction to Web Development (HTML/CSS/JS overview)",
+        resource: "https://www.w3schools.com/whatis/",
+        video: "https://youtu.be/3JluqTojuME"
+    },
+    {
+        title: "HTML Basics: Tags, Attributes, Headings, Paragraphs",
+        resource: "https://www.w3schools.com/html/html_basic.asp",
+        video: "https://youtu.be/pQN-pnXPaVg"
+    },
+    {
+        title: "Links, Images, Lists, Tables",
+        resource: "https://www.w3schools.com/html/",
+        video: "https://youtu.be/kUMe1FH4CHE"
+    },
+    {
+        title: "HTML Forms & Input Types",
+        resource: "https://www.w3schools.com/html/html_forms.asp",
+        video: "https://youtu.be/fNcJuPIZ2WE"
+    },
+    {
+        title: "CSS Basics: Selectors, Colors, Fonts",
+        resource: "https://www.w3schools.com/css/css_intro.asp",
+        video: "https://youtu.be/OXGznpKZ_sA"
+    },
+    {
+        title: "CSS Box Model, Margin, Padding, Border",
+        resource: "https://www.w3schools.com/css/css_boxmodel.asp",
+        video: "https://youtu.be/rIO5326FgPE"
+    },
+    {
+        title: "Flexbox Fundamentals",
+        resource: "https://www.w3schools.com/css/css3_flexbox.asp",
+        video: "https://youtu.be/fYq5PXgSsbE"
+    },
+    {
+        title: "Responsive Design + Media Queries",
+        resource: "https://www.w3schools.com/css/css_rwd_intro.asp",
+        video: "https://youtu.be/srvUrASNj0s"
+    },
+    {
+        title: "CSS Grid Layout",
+        resource: "https://www.w3schools.com/css/css_grid.asp",
+        video: "https://youtu.be/0xMQfnTU6oo"
+    },
+    {
+        title: "JavaScript Basics: Variables, Operators",
+        resource: "https://www.w3schools.com/js/js_intro.asp",
+        video: "https://youtu.be/W6NZfCO5SIk"
+    },
+    {
+        title: "JS Conditions and Loops",
+        resource: "https://www.w3schools.com/js/js_if_else.asp",
+        video: "https://youtu.be/8dWL3wF_OMw"
+    },
+    {
+        title: "Functions in JavaScript",
+        resource: "https://www.w3schools.com/js/js_functions.asp",
+        video: "https://youtu.be/uxb5cF1rU9c"
+    },
+    {
+        title: "DOM Manipulation",
+        resource: "https://www.w3schools.com/js/js_htmldom.asp",
+        video: "https://youtu.be/0ik6X4DJKCc"
+    },
+    {
+        title: "JavaScript Events",
+        resource: "https://www.w3schools.com/js/js_events.asp",
+        video: "https://youtu.be/Yi3j0qY79Kg"
+    },
+    {
+        title: "Form Validation Using JavaScript",
+        resource: "https://www.w3schools.com/js/js_validation.asp",
+        video: "https://youtu.be/In0nB0ABaUk"
+    },
+    {
+        title: "LocalStorage / SessionStorage",
+        resource: "https://www.w3schools.com/js/js_api_web_storage.asp",
+        video: "https://youtu.be/fYTTUBa-lPc"
+    },
+    {
+        title: "Basic Portfolio Website (HTML + CSS)",
+        resource: "https://www.freecodecamp.org/news/build-portfolio-website-html-css/",
+        video: "https://youtu.be/ldwlOzRvYOU"
+    },
+    {
+        title: "Mobile-Responsive Navbar",
+        resource: "https://www.w3schools.com/howto/howto_js_topnav_responsive.asp",
+        video: "https://youtu.be/At4B7A4GOPg"
+    },
+    {
+        title: "Build a Landing Page",
+        resource: "https://www.freecodecamp.org/news/html-css-tutorial-build-a-landing-page/",
+        video: "https://youtu.be/We2Kv1Hf5n8"
+    },
+    {
+        title: "JavaScript Mini Project: Calculator",
+        resource: "https://www.geeksforgeeks.org/javascriptprojects/",
+        video: "https://youtu.be/j59qQ7YWLxw"
+    },
+    {
+        title: "To-Do List Web App",
+        resource: "https://www.geeksforgeeks.org/simpletodo-list-using-html-css-and-js/",
+        video: "https://youtu.be/2wCpkOk2uCg"
+    },
+    {
+        title: "Weather App Using API",
+        resource: "https://openweathermap.org/api",
+        video: "https://youtu.be/WZNG8UomjSI"
+    },
+    {
+        title: "Responsive Login/Signup Page",
+        resource: "https://www.w3schools.com/howto/howto_css_login_form.asp",
+        video: "https://youtu.be/3xlwsGnd6Yk"
+    },
+    {
+        title: "Host Website on Netlify / GitHub Pages",
+        resource: "https://docs.github.com/en/pages",
+        video: "https://youtu.be/QyFcl_Fba-k"
+    }
 ];
 
-const taskGrid = document.getElementById("taskGrid");
+const taskContainer = document.getElementById("taskContainer");
 const searchInput = document.getElementById("searchInput");
-const noResults = document.getElementById("noResults");
+const taskCount = document.getElementById("taskCount");
 
-function displayTasks(taskArray) {
-    taskGrid.innerHTML = "";
+function displayTasks(taskList) {
+    taskContainer.innerHTML = "";
 
-    if (taskArray.length === 0) {
-        noResults.style.display = "block";
+    taskCount.textContent = `Showing ${taskList.length} of ${tasks.length} tasks`;
+
+    if (taskList.length === 0) {
+        taskContainer.innerHTML = '<p class="no-results">No tasks found. Try another search.</p>';
         return;
     }
 
-    noResults.style.display = "none";
-
-    taskArray.forEach(function(task) {
+    taskList.forEach((task) => {
         const card = document.createElement("div");
         card.className = "task-card";
 
-        const number = document.createElement("span");
-        number.className = "task-number";
-        number.textContent = "TASK " + String(task.number).padStart(2, "0");
+        const number = tasks.indexOf(task) + 1;
 
-        const heading = document.createElement("h3");
-        heading.textContent = task.title;
+        card.innerHTML = `
+            <span class="task-number">TASK ${number}</span>
+            <h3>${task.title}</h3>
+            <div class="task-links">
+                <a href="${task.resource}" target="_blank" rel="noopener noreferrer" class="resource-link">Learning Resource ↗</a>
+                <a href="${task.video}" target="_blank" rel="noopener noreferrer" class="video-link">Watch Video ▶</a>
+            </div>
+        `;
 
-        const description = document.createElement("p");
-        description.textContent = task.description;
-
-        const tech = document.createElement("div");
-        tech.className = "task-tech";
-        tech.textContent = task.tech;
-
-        card.appendChild(number);
-        card.appendChild(heading);
-        card.appendChild(description);
-        card.appendChild(tech);
-
-        if (task.link) {
-            const link = document.createElement("a");
-            link.className = "task-link";
-            link.href = task.link;
-            link.target = "_blank";
-            link.rel = "noopener noreferrer";
-            link.textContent = "View Reference / Project";
-            card.appendChild(link);
-        }
-
-        taskGrid.appendChild(card);
+        taskContainer.appendChild(card);
     });
 }
 
-searchInput.addEventListener("input", function() {
-    const searchText = searchInput.value.toLowerCase();
+searchInput.addEventListener("input", function () {
+    const searchText = this.value.toLowerCase();
 
-    const filteredTasks = tasks.filter(function(task) {
-        return (
-            task.title.toLowerCase().includes(searchText) ||
-            task.description.toLowerCase().includes(searchText) ||
-            task.tech.toLowerCase().includes(searchText)
-        );
+    const filteredTasks = tasks.filter((task, index) => {
+        return task.title.toLowerCase().includes(searchText) ||
+            String(index + 1).includes(searchText);
     });
 
     displayTasks(filteredTasks);
-});
-
-const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.getElementById("navLinks");
-
-menuToggle.addEventListener("click", function() {
-    navLinks.classList.toggle("active");
-});
-
-document.querySelectorAll(".nav-links a").forEach(function(link) {
-    link.addEventListener("click", function() {
-        navLinks.classList.remove("active");
-    });
 });
 
 displayTasks(tasks);

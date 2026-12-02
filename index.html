@@ -4,86 +4,66 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Internship Task Reference</title>
+    <title>Internship Task Reference Website</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <nav class="navbar">
-        <a href="#home" class="logo">My Internship</a>
-
-        <div class="nav-links" id="navLinks">
-            <a href="#home">Home</a>
-            <a href="#tasks">Tasks</a>
-            <a href="#about">About</a>
-        </div>
-
-        <button class="menu-toggle" id="menuToggle">☰</button>
-    </nav>
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Internship<span>Hub.</span></a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#tasks">All Tasks</a>
+                <a href="#about">About</a>
+            </div>
+        </nav>
+    </header>
 
     <section class="hero" id="home">
         <div class="hero-content">
-            <span class="tag">MY LEARNING JOURNEY</span>
-            <h1>Internship Task Reference</h1>
-            <p>Explore my web development journey from HTML basics to real-world projects.</p>
-            <a href="#tasks" class="hero-btn">Explore All Tasks</a>
-        </div>
-        <div class="hero-icon">💻</div>
-    </section>
-
-    <section class="stats">
-        <div class="stat-card">
-            <h2>23</h2>
-            <p>Learning Tasks</p>
-        </div>
-        <div class="stat-card">
-            <h2>3</h2>
-            <p>Core Technologies</p>
-        </div>
-        <div class="stat-card">
-            <h2>1</h2>
-            <p>Learning Journey</p>
+            <p class="tagline">MY INTERNSHIP JOURNEY</p>
+            <h1>Learn. Practice. <span>Build.</span></h1>
+            <p class="hero-text">
+                Explore all 24 internship tasks with useful learning resources
+                and video tutorials in one place.
+            </p>
+            <a href="#tasks" class="main-button">Explore Tasks</a>
         </div>
     </section>
 
     <section class="tasks-section" id="tasks">
         <div class="section-heading">
-            <span class="tag">EXPLORE AND LEARN</span>
-            <h2>My Internship Tasks</h2>
-            <p>Explore the topics, concepts and projects covered during my internship.</p>
+            <p class="tagline">YOUR LEARNING LIBRARY</p>
+            <h2>Internship Tasks</h2>
+            <p>Find your task and start learning.</p>
         </div>
 
-        <div class="search-box">
-            <input type="text" id="searchInput" placeholder="Search your task...">
-            <span>🔍</span>
+        <div class="search-area">
+            <input type="text" id="searchInput" placeholder="Search tasks by name or number...">
         </div>
 
-        <div class="task-grid" id="taskGrid"></div>
-        <p id="noResults">No tasks found. Try another search.</p>
+        <div class="task-count" id="taskCount"></div>
+
+        <div class="task-container" id="taskContainer"></div>
     </section>
 
     <section class="about-section" id="about">
-        <div class="about-content">
-            <span class="tag">ABOUT THIS WEBSITE</span>
-            <h2>My Web Development Journey</h2>
-            <p>
-                This website is a collection of my internship learning tasks.
-                It showcases my progress in HTML, CSS and JavaScript,
-                along with the practical projects I have created.
-            </p>
-            <div class="skills">
-                <span>HTML5</span>
-                <span>CSS3</span>
-                <span>JavaScript</span>
-                <span>Responsive Design</span>
-            </div>
-        </div>
+        <p class="tagline">ABOUT THIS WEBSITE</p>
+        <h2>My Internship Learning Journey</h2>
+        <p>
+            This website is created to organize all 24 internship tasks,
+            including HTML, CSS, JavaScript, responsive web design and
+            practical web development projects.
+        </p>
     </section>
 
     <footer>
-        <h3>My Internship Journey 💚</h3>
-        <p>Learning, Creating and Growing Every Day.</p>
-        <p>© 2026 Internship Task Reference</p>
+        <h3>Internship<span>Hub.</span></h3>
+        <p>Designed and developed as part of my web development internship.</p>
+        <p class="copyright">© 2026 Internship Task Reference Website</p>
     </footer>
 
     <script src="script.js"></script>
